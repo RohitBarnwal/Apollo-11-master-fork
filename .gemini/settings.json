@@ -1,0 +1,65 @@
+{
+  "preferredEditor": "vscode",
+  "coreTools": ["ShellTool(ls -l)"],
+  "excludeTools": ["ShellTool(rm -rf)"],
+    "Geminicodeassist: Rules": [
+        "When creating new functions, all Doc blocks must include a @since tag with the version number.",
+        "For any user-facing text, always use WordPress internationalization functions like __() or _e().",
+        "When validating input in a public method, use _doing_it_wrong() to report errors, including the method name, a clear message, and the WordPress version number."
+    ],
+  "mcpServers": {
+    "sequential-thinking": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/home/rohitkumar/gemini_projects"
+      ]
+    },
+    "puppeteer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-puppeteer"
+      ]
+    },
+    "github": {
+      "httpUrl": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": ""
+      },
+      "timeout": 5000
+    },
+    "context7": {
+      "httpUrl": "https://mcp.context7.com/mcp"
+    },
+    "agentql": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "agentql-mcp"
+      ],
+      "env": {
+        "AGENTQL_API_KEY": "CXfpVObdDgS9fduBWyrwGP868Bm3gSu1LNArqP107HLTnz38wFuXrw"
+      }
+    },
+    "memory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ],
+      "env": {
+        "MEMORY_FILE_PATH": "/Users/rohit/Downloads/memory/memory.json"
+      }
+    }
+  }
+}
+
